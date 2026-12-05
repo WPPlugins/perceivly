@@ -1,0 +1,19 @@
+/* Perceivly admin screen and dashboard widget. Colors come from WordPress admin styles. */
+.perceivly-lead { max-width: 48rem; font-size: 14px; }
+.perceivly-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 16px 20px; margin: 16px 0; max-width: 60rem; }
+.perceivly-card h2, .perceivly-card h3 { margin-top: 0; }
+.perceivly-muted { color: #50575e; }
+.perceivly-scores { display: flex; flex-wrap: wrap; gap: 32px; }
+.perceivly-score { margin: 8px 0; }
+.perceivly-score-number { font-size: 32px; font-weight: 600; line-height: 1.2; }
+.perceivly-counts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 8px 0; padding: 0; list-style: none; }
+.perceivly-sev::before { display: inline-block; width: 1em; margin-right: 4px; text-align: center; }
+.perceivly-sev-critical::before { content: "\25C6"; color: #b32d2e; }
+.perceivly-sev-serious::before { content: "\25B2"; color: #996800; }
+.perceivly-sev-moderate::before { content: "\25CF"; color: #996800; }
+.perceivly-sev-minor::before { content: "\25CB"; color: #50575e; }
+.perceivly-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.perceivly-inline-form { display: inline-block; margin: 0; }
+.perceivly-table { max-width: 60rem; }
+.perceivly-code { white-space: pre-wrap; word-break: break-word; background: #f6f7f7; padding: 8px 12px; border-radius: 4px; }
+.perceivly-applied li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
